@@ -3,6 +3,17 @@
 Žaidimas – failas `index.html` (atsidaro per GitHub Pages).
 Naujausi atnaujinimai – viršuje. Laikas – Lietuvos (Europe/Vilnius).
 
+## 2026-12-22 16:19 — v250 Kalėdos visuose pasauliuose 🎄
+
+- Kalėdų renginys iki 2027-01-10 VISUOSE pasauliuose: Crazy pasaulyje, dinozaurų saloje, požemyje, Debesų saloje ir Siaubo pasaulyje.
+- Sninga (požemyje – ne), visur kalėdinės eglutės su mirksinčiomis lemputėmis, sniego seniai ir dovanos po eglėmis.
+- Kasdien renkamos dovanėlės 🎁 (25 Crazy pasaulyje + po 15 kituose) – kiekviena virsta meduoliu 🍪.
+- Kalėdų Senelis centre: kalėdinė parduotuvė (Senelio kepurė, elniuko ragai, barzda, dovanų maišas, gyvūnėliai Elniukas ir Sniego seniukas, skraidančios Kalėdų rogės) ir kasdienė dovana +🍪5.
+- Užduotis „Sudužusi Kalėdų žvaigždė“: 5 šukės (po vieną kiekviename pasaulyje) → slapta Kalėdų žvaigždės karūna ir 🍪50.
+- Pasauliuose: Kalėdinis T-Rex (dino), kristalų eglė ir girliandos (požemis), skraidančios Senelio rogės (Crazy pasaulis ir Debesų sala), zombiai sniego seniai (Siaubo pasaulis).
+- Marko mažame pasaulyje – milžiniška eglė ir dovanos kambaryje; povandeniniame laive – Kalėdų Senelio kepurė.
+- 2 nauji pasiekimai: „Kalėdų dvasia“ ir „Kalėdų stebuklas“. Viskas išversta į anglų kalbą.
+
 ## 2026-11-12 14:44 — v249 Transporto parduotuvė vėl veikia
 
 - Klaida: transporto stende pirkimo mygtukai buvo po labai ilgu aprašymų sąrašu, todėl jų nesimatė ir nieko nebuvo galima nusipirkti.
