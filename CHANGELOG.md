@@ -3,6 +3,11 @@
 Žaidimas – failas `index.html` (atsidaro per GitHub Pages).
 Naujausi atnaujinimai – viršuje. Laikas – Lietuvos (Europe/Vilnius).
 
+## 2026-12-22 16:40 — v251 Vaizdo sukimas pele
+
+- Jei naršyklė neleidžia „užrakinti“ pelės, vaizdą dabar galima sukti tempiant pele (laikyk mygtuką ir judink).
+- Kalėdų renginio klaida nebegali sustabdyti viso žaidimo.
+
 ## 2026-12-22 16:19 — v250 Kalėdos visuose pasauliuose 🎄
 
 - Kalėdų renginys iki 2027-01-10 VISUOSE pasauliuose: Crazy pasaulyje, dinozaurų saloje, požemyje, Debesų saloje ir Siaubo pasaulyje.
