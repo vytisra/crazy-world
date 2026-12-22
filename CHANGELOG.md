@@ -3,6 +3,11 @@
 Žaidimas – failas `index.html` (atsidaro per GitHub Pages).
 Naujausi atnaujinimai – viršuje. Laikas – Lietuvos (Europe/Vilnius).
 
+## 2026-12-22 16:59 — v252 Tamsi Kalėdų naktis ir užšalusi jūra ❄
+
+- Per Kalėdas visuose pasauliuose amžina tamsi Kalėdų naktis (ir Debesų saloje) – geriau matosi lemputės ir sniegas.
+- Povandeniniame pasaulyje visas vanduo užšalęs: jūros paviršius – ledas su varvekliais, plaukia ledo lytys, vanduo ledinis; laivo viduje – ledinis vanduo, o prie prieplaukos vanduo virto ledu.
+
 ## 2026-12-22 16:40 — v251 Vaizdo sukimas pele
 
 - Jei naršyklė neleidžia „užrakinti“ pelės, vaizdą dabar galima sukti tempiant pele (laikyk mygtuką ir judink).
