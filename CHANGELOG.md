@@ -3,6 +3,10 @@
 Žaidimas – failas `index.html` (atsidaro per GitHub Pages).
 Naujausi atnaujinimai – viršuje. Laikas – Lietuvos (Europe/Vilnius).
 
+## 2026-12-22 18:46 — v255 Kalėdų Senelio rogės su 9 elniais 🦌
+
+- Visas Kalėdų Senelio roges (LIMITED prizą, skraidančias roges parduotuvėje ir rogės danguje) dabar tempia 9 elniai: 4 poros ir priekyje Rudolfas su šviečiančia raudona nosimi. Rogės be ratų ir skraido.
+
 ## 2026-12-22 18:35 — v254 Elfas Pingvinas, Kalėdų Senelis danguje ir skraidančios LIMITED rogės 🛷
 
 - Sniegyno papuošimas dabar – paskutinis: jis kabo ant eglutės Ledynų karaliaus rūmuose. Karalius sako, kad tai JO papuošimas, ir atiduos tik nugalėjus jo sargybinį – ELFĄ PINGVINĄ.
