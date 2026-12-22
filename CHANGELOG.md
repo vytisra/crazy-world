@@ -3,6 +3,11 @@
 Žaidimas – failas `index.html` (atsidaro per GitHub Pages).
 Naujausi atnaujinimai – viršuje. Laikas – Lietuvos (Europe/Vilnius).
 
+## 2026-12-22 19:02 — v256 Naujos Kalėdų Senelio rogės 🛷
+
+- Kalėdų Senelio rogės perdarytos: lenkta raudona forma su aukšta atkalte, auksiniai kraštai, juodas diržas su auksine sagtimi ir auksinės riestos pavažos su spiralėmis. Jas vis dar tempia 9 elniai, ratų nėra.
+- Naujos rogės naudojamos LIMITED prizui, Kalėdų parduotuvės skraidančioms rogėms ir Kalėdų Seneliui danguje.
+
 ## 2026-12-22 18:46 — v255 Kalėdų Senelio rogės su 9 elniais 🦌
 
 - Visas Kalėdų Senelio roges (LIMITED prizą, skraidančias roges parduotuvėje ir rogės danguje) dabar tempia 9 elniai: 4 poros ir priekyje Rudolfas su šviečiančia raudona nosimi. Rogės be ratų ir skraido.
