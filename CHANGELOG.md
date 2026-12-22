@@ -3,6 +3,15 @@
 Žaidimas – failas `index.html` (atsidaro per GitHub Pages).
 Naujausi atnaujinimai – viršuje. Laikas – Lietuvos (Europe/Vilnius).
 
+## 2026-12-22 18:35 — v254 Elfas Pingvinas, Kalėdų Senelis danguje ir skraidančios LIMITED rogės 🛷
+
+- Sniegyno papuošimas dabar – paskutinis: jis kabo ant eglutės Ledynų karaliaus rūmuose. Karalius sako, kad tai JO papuošimas, ir atiduos tik nugalėjus jo sargybinį – ELFĄ PINGVINĄ.
+- Boso kova: Elfas Pingvinas meta sniego gniūžtes ir čiuožia ant pilvo; jam apsvaigus (⭐) užšok ant jo arba spausk F. Jis turi 6 gyvybes, tu – 5; supykęs tampa greitesnis.
+- Ledo bokštas sniegyne pašalintas.
+- Per Kalėdas vietoj ateivių NLO danguje skraido Kalėdų Senelis su rogėmis; jei jis pagrobia tave – gauni slaptą KALĖDŲ SENELIO ELNIO MAŠINĄ.
+- LIMITED prizas dabar – tikros Kalėdų Senelio rogės su 4 elniais, kurios SKRAIDO (Space).
+- Ant didžiosios eglės kamieno užrašas „GRUODŽIO 26 DIENA – ADMIN ABUSE“.
+
 ## 2026-12-22 17:55 — v253 Didžioji Kalėdų eglė ir elfo užduotis 🧝
 
 - Pačiame Crazy pasaulio viduryje – milžiniška Kalėdų eglė, o prie jos stovi Elfas Žvangutis (F – kalbėtis).
