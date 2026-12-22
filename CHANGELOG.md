@@ -3,6 +3,19 @@
 Žaidimas – failas `index.html` (atsidaro per GitHub Pages).
 Naujausi atnaujinimai – viršuje. Laikas – Lietuvos (Europe/Vilnius).
 
+## 2026-12-22 17:55 — v253 Didžioji Kalėdų eglė ir elfo užduotis 🧝
+
+- Pačiame Crazy pasaulio viduryje – milžiniška Kalėdų eglė, o prie jos stovi Elfas Žvangutis (F – kalbėtis).
+- Elfas: „Nuo eglutės nukrito visi papuošimai, nors jų buvo tik 4! Jei padėsi juos surasti, gausi LIMITED skiną su mašina!“
+- 4 papuošimai, kiekviename biome – kitas iššūkis:
+  - Dykumoje – pagauk pabėgusį meduolių žmogeliuką (jis bėga nuo tavęs).
+  - Mieste – surink 6 Kalėdų varpelius per 75 sekundes.
+  - Sniegyne – užlipk ledo bokštu iki pat viršaus.
+  - Ugnikalnyje – pralėk pro 6 ugnies žiedus iš eilės per 35 sekundes.
+- Rasti papuošimai atsiranda ant didžiosios eglės.
+- Prizas: LIMITED elfo drabužiai (kepurė su varpeliu, elfo kostiumas, riestanosiai batai) ir LIMITED rogučių mašina (klavišas I).
+- Naujas pasiekimas „Eglutės gelbėtojas“.
+
 ## 2026-12-22 16:59 — v252 Tamsi Kalėdų naktis ir užšalusi jūra ❄
 
 - Per Kalėdas visuose pasauliuose amžina tamsi Kalėdų naktis (ir Debesų saloje) – geriau matosi lemputės ir sniegas.
