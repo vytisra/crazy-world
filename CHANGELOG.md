@@ -3,6 +3,10 @@
 Žaidimas – failas `index.html` (atsidaro per GitHub Pages).
 Naujausi atnaujinimai – viršuje. Laikas – Lietuvos (Europe/Vilnius).
 
+## 2026-12-23 15:34 — v257 Naujas užrašas ant eglės
+
+- Ant didžiosios eglės kamieno dabar parašyta „ADMIN ABUSE – 24 DIENA 17:00“.
+
 ## 2026-12-22 19:02 — v256 Naujos Kalėdų Senelio rogės 🛷
 
 - Kalėdų Senelio rogės perdarytos: lenkta raudona forma su aukšta atkalte, auksiniai kraštai, juodas diržas su auksine sagtimi ir auksinės riestos pavažos su spiralėmis. Jas vis dar tempia 9 elniai, ratų nėra.
