@@ -3,6 +3,15 @@
 Žaidimas – failas `index.html` (atsidaro per GitHub Pages).
 Naujausi atnaujinimai – viršuje. Laikas – Lietuvos (Europe/Vilnius).
 
+## 2026-12-24 15:51 — v259 Užrašas ant eglės: 25 diena
+
+- Ant didžiosios eglės kamieno dabar parašyta „ADMIN ABUSE – 25 DIENA 17:00“.
+
+## 2026-12-23 20:44 — v258 Visi padarai pasipuošę Kalėdoms 🎅
+
+- Per Kalėdas visi žaidimo žmonės ir gyvūnai (gyventojai, vaikai, karaliai, gyvūnėliai, pingvinai, karvės, dinozaurai, zombiai, Marko pasaulio padarai) turi Kalėdų Senelio kepurę ir girliandą su mirksinčiomis lemputėmis.
+- Mažame Marko pasaulyje Kalėdų eglė perkelta į kambario vidurį – ji nebelenda į sieną ir į voratinklio kampą; dovanos aplink eglę.
+
 ## 2026-12-23 15:34 — v257 Naujas užrašas ant eglės
 
 - Ant didžiosios eglės kamieno dabar parašyta „ADMIN ABUSE – 24 DIENA 17:00“.
